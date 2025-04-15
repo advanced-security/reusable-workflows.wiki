@@ -18,6 +18,7 @@
 **Security:**
 
 - [Dependency Review](https://github.com/advanced-security/reusable-workflows/wiki/Security%E2%80%90DepReview)
+- [Policy as Code](https://github.com/advanced-security/reusable-workflows/wiki/Policy-as-Code)
 
 ***
 
