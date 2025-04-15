@@ -4,6 +4,8 @@
 
 Example of using Policy as Code
 
+- [Security Policy](https://github.com/advanced-security/reusable-workflows/tree/main/security)
+
 ## Usage
 
 **Simple:**
